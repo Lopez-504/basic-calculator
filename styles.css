@@ -1,0 +1,64 @@
+body{                  
+    margin: 20;
+    display: flex;
+    justify-content: center;    /*vertical alignment*/
+    align-items: center;        /*Horizontal alignment*/
+    height: 100vh;
+    background-color: rgb(207, 214, 207);
+}
+
+#calculator{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(34, 51, 58);
+    border-radius: 16px;
+    max-width: 500px;
+    overflow: hidden;       /*if content overflows*/
+}
+
+#display{                   
+    width: 100%;
+    padding: 20px;
+    padding-left: 10px;
+    font-size: 4.5rem;
+    text-align: left;
+    border: none;
+    color: white;
+    background-color: rgb(35, 33, 33);
+    text-overflow: ellipsis;    /*ellipsis is quite clean*/
+}
+
+#keys{                   /* this # is for ids */
+    display: grid;
+    grid-template-columns: repeat(4,1fr);   /* fr: fractional unit; 1fr --> even space for all columns*/
+    gap: 10px;          /* between rows */
+    padding: 25px;      /* around the grid*/
+}              
+
+button{
+    width: 100px;
+    height: 100px;
+    border-radius: 35px;
+    border: none;
+    background-color: rgb(145, 193, 187);
+    color: rgb(25, 6, 5);        /* text color */
+    font-size: 1.7rem;
+    font-weight: light;
+    cursor: pointer;         /* cursor when hovering over */
+}
+button:hover{       /*hover pseudo class*/
+    background-color: hsl(185, 24%, 80%);
+}
+button:active{
+    background-color: hsl(185, 24%, 100%);
+}
+.op-btn{                
+    background-color: hsl(26, 87%, 47%);
+}
+.op-btn:hover{
+    background-color: hsl(26, 87%, 59%);
+}
+.op-btn:active{
+    background-color: hsl(26, 87%, 69%);
+}
+
+/*give style to inputs too*/
